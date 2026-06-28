@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kalkidan Solomon | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --bg:#081229;
+    --card:#132340;
+    --primary:#7c3aed;
+    --secondary:#3b82f6;
+    --accent:#38bdf8;
+    --text:#ffffff;
+    --gray:#d1d5db;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+}
+
+header{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    background:linear-gradient(135deg,#312e81,#2563eb,#7c3aed);
+    animation:gradient 10s infinite alternate;
+}
+
+@keyframes gradient{
+    from{
+        background-position:left;
+    }
+    to{
+        background-position:right;
+    }
+}
+
+header h1{
+    font-size:65px;
+    margin-bottom:15px;
+}
+
+header p{
+    font-size:22px;
+    color:white;
+    margin-bottom:30px;
+}
+
+.magic-btn{
+    padding:15px 35px;
+    border:none;
+    background:white;
+    color:#312e81;
+    border-radius:40px;
+    cursor:pointer;
+    font-size:18px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.magic-btn:hover{
+    transform:scale(1.08);
+    background:#7c3aed;
+    color:white;
+    box-shadow:0 0 25px #fff;
+}
+
+nav{
+    position:sticky;
+    top:0;
+    background:#132340;
+    padding:18px;
+    text-align:center;
+    z-index:100;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:20px;
+    font-size:18px;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#38bdf8;
+}
+
+.container{
+    width:85%;
+    max-width:1000px;
+    margin:auto;
+}
+
+section{
+    margin:40px 0;
+    background:var(--card);
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,.3);
+}
+
+section h2{
+    margin-bottom:20px;
+    color:#38bdf8;
+    font-size:35px;
+}
+
+.about-box{
+    display:flex;
+    gap:30px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.profile-img{
+    width:180px;
+    height:180px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #7c3aed;
+    transition:.6s;
+}
+
+.profile-img:hover{
+    transform:rotate(360deg);
+}
+
+.about-text{
+    flex:1;
+    font-size:18px;
+    line-height:1.8;
+}
+
+.skills-grid{
+    display:flex;
+    flex-wrap:wrap;
+    list-style:none;
+    gap:15px;
+}
+
+.skills-grid li{
+    background:#1d4ed8;
+    padding:12px 25px;
+    border-radius:40px;
+    transition:.3s;
+}
+
+.skills-grid li:hover{
+    transform:translateY(-5px);
+    background:#7c3aed;
+}
+
+.project{
+    background:#1e3a5f;
+    padding:20px;
+    border-radius:15px;
+    margin-top:20px;
+    transition:.4s;
+}
+
+.project:hover{
+    transform:translateX(10px);
+}
+
+.project h3{
+    margin-bottom:10px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+input,textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    background:#0f172a;
+    color:white;
+}
+
+input:focus,
+textarea:focus{
+    outline:2px solid #38bdf8;
+}
+
+button[type=submit]{
+    padding:15px;
+    background:#7c3aed;
+    color:white;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+button[type=submit]:hover{
+    background:#2563eb;
+}
+
+footer{
+    background:#312e81;
+    text-align:center;
+    padding:20px;
+    font-size:18px;
+}
+
+.sparkle{
+    color:#38bdf8;
+    text-shadow:0 0 15px white;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h1 id="heroTitle">Kalkidan Solomon</h1>
+
+<p>ITS student| Web Developer </p>
+
+<button class="magic-btn" id="magicBtn">
+✨ Discover My Portfolio
+</button>
+
+</header>
+
+<nav>
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<div class="container">
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="about-box">
+
+<img src="photo.jpg" class="profile-img" alt="Kalkidan Solomon">
+
+<p class="about-text">
+    Hello! I'm <strong>Kalkidan Solomon</strong>, a ITS who enjoys learning programming and creating beautiful websites.
+
+I have experience using HTML, CSS, JavaScript and Java, and I'm continuously improving my skills by building projects.
+
+My goal is to become a professional software engineer and develop creative solutions that make people's lives easier.
+
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Skills</h2>
+
+<ul class="skills-grid">
+
+<li>HTML</li>
+
+<li>CSS</li>
+
+<li>JavaScript</li>
+
+<li>Java</li>
+
+<li>Git & GitHub</li>
+
+<li>Problem Solving</li>
+
+</ul>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="project">
+
+<h3>Student Record System</h3>
+
+<p>Developed a Java application using Object-Oriented Programming principles to manage student information efficiently.</p>
+
+</div>
+
+<div class="project">
+
+<h3>E-Commerce Management System</h3>
+
+<p>Collaborated with a team to develop an e-commerce platform using Java and GitHub for version control.</p>
+
+</div>
+
+<div class="project">
+
+<h3>Personal Portfolio Website</h3>
+
+<p>A responsive portfolio website built using HTML, CSS and JavaScript.</p>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact Me</h2>
+
+<p style="margin-bottom:20px;">
+
+📧 Email:
+<a href="mailto:kalkidan@gmail.com" style="color:#7c3aed;">kalkidan@gmail.com</a>
+
+</a>
+
+</p>
+
+<form id="portfolioForm">
+
+<input type="text" id="name" placeholder="Your Name" required>
+
+<input type="email" id="email" placeholder="Your Email" required>
+
+<textarea id="message" rows="5" placeholder="Write your message..." required></textarea>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+</div>
+
+<footer>
+
+© 2026 Kalkidan Solomon | All Rights Reserved
+
+</footer>
+<script>
+
+    // Hero button animation
+    const magicBtn = document.getElementById("magicBtn");
+    const heroTitle = document.getElementById("heroTitle");
+    
+    magicBtn.addEventListener("click", () => {
+    
+        heroTitle.classList.toggle("sparkle");
+    
+        if (heroTitle.classList.contains("sparkle")) {
+    
+            magicBtn.innerHTML = "💜 Welcome to My Portfolio!";
+    
+            document.body.style.background =
+                "linear-gradient(135deg,#0f172a,#1e3a8a,#312e81)";
+    
+        } else {
+    
+            magicBtn.innerHTML = "✨ Discover My Portfolio";
+    
+            document.body.style.background = "#081229";
+    
+        }
+    
+    });
+    
+    // Contact Form
+    const form = document.getElementById("portfolioForm");
+    
+    form.addEventListener("submit", function(e){
+    
+        e.preventDefault();
+    
+        const name = document.getElementById("name").value;
+    
+        alert(
+            "Thank you, " +
+            name +
+            "! Your message has been sent successfully."
+        );
+    
+        form.reset();
+    
+    });
+    
+    // Fade-in Animation
+    const sections = document.querySelectorAll("section");
+    
+    const observer = new IntersectionObserver((entries) => {
+    
+        entries.forEach((entry) => {
+    
+            if(entry.isIntersecting){
+    
+                entry.target.style.opacity = "1";
+                entry.target.style.transform = "translateY(0)";
+    
+            }
+    
+        });
+    
+    });
+    
+    sections.forEach((section)=>{
+    
+        section.style.opacity="0";
+        section.style.transform="translateY(50px)";
+        section.style.transition="all .8s ease";
+    
+        observer.observe(section);
+    
+    });
+    
+    // Dynamic Greeting
+    const hour = new Date().getHours();
+    
+    let greeting = "";
+    
+    if(hour < 12){
+    
+        greeting = "☀️ Good Morning!";
+    
+    }
+    else if(hour < 18){
+    
+        greeting = "🌤️ Good Afternoon!";
+    
+    }
+    else{
+    
+        greeting = "🌙 Good Evening!";
+    
+    }
+    
+    console.log(greeting);
+    
+    </script>
+    
+    </body>
+    </html>
